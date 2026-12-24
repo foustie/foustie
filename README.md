@@ -27,7 +27,7 @@ I build AI agents and the products around them, then test them against real conv
 
 ### Stack
 
-TypeScript · React · Next.js · React Native · Node.js · Postgres · Supabase · Python · Go · Cloudflare Workers · LLM evals
+TypeScript · React · Next.js · React Native · Node.js · Postgres · Supabase · Python · Cloudflare Workers · LLM evals
 
 ### Calling card
 
